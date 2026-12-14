@@ -55,7 +55,7 @@ jest_to(X, albatros) :-
 d)
 1. Prolog szuka reguły, która pasuje do celu. Pasuje tylko jest_to(X, tygrys). Podcele to: ssak(Z0, drapieznik(Z), ma_czarne_pasy(Z).
 2. Pierwszy pasujący fakt ma_siersc(gepard) więc Z=gepard
-3. drapieznik(gepard) → je_mieso(gepard) 
+3. drapieznik(gepard) - je_mieso(gepard) 
 4. ma_czarne_pasy(gepard) - nie, więc porażka, nawrót
 5. Wraca do ma_sierc(Z) i bierze kolejny fakt, ma_sierc(tygrys), więc Z = tygrys
 6. drapieznik(tygrys) - je_mieso(tygrys) - tak
